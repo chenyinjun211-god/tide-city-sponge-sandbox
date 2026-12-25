@@ -1,0 +1,20 @@
+{
+  "name": "tide-city-sponge-sandbox",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "潮汐城市：可回溯的海绵城市沙盘",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.188.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  }
+}
